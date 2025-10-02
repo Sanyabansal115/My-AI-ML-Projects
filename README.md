@@ -1,6 +1,6 @@
-# My AI-ML Projects
+# My-AI-ML-Projects
 
-This repository contains my machine learning and artificial intelligence projects.
+A collection of my machine learning and AI projects
 
 ## Projects
 
@@ -20,7 +20,7 @@ This repository contains my machine learning and artificial intelligence project
 ### Installation
 1. Clone this repository
 ```bash
-git clone https://github.com/yourusername/My-AI-ML-Projects.git
+git clone https://github.com/Sanyabansal115/My-AI-ML-Projects.git
 ```
 
 2. Navigate to the project directory
